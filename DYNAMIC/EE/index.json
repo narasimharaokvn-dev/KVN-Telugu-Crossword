@@ -1,6 +1,17 @@
 {
-  "latestCompleteId": "261115",
+  "latestCompleteId": "261206",
   "puzzles": [
+    {
+      "id": "261206",
+      "title": "EE Puzzle 261206",
+      "imageFile": "261206.png",
+      "gridFile": "261206.json",
+      "clueFile": "261206C.json",
+      "solutionFile": null,
+      "acrossCount": 35,
+      "downCount": 34,
+      "complete": true
+    },
     {
       "id": "261115",
       "title": "EE Puzzle 261115",
