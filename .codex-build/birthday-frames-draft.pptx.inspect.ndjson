@@ -1,0 +1,26 @@
+{"kind":"deck","id":"pr/4vpwts","name":"Deck"}
+{"kind":"layout","id":"ly/vqh03i9c","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/5grat83i","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/a1krm983","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/o3614z6d","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/ut8b2hgn","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/ix0zilsf","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/21onmpc3","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/2lcrlf","slideIndex":0,"layout":{"id":"ly/21onmpc3","name":"Blank"},"title":"Slide 1","textShapes":0,"backgroundColor":"rgba(0,0,0,1)"}
+{"kind":"image","id":"im/obqt8bip","slideIndex":0,"position":{"left":0,"top":0,"width":1208,"height":637},"fit":"contain","name":"","alt":"image (1).png"}
+{"kind":"notes","id":"nt/2lcrlf","slideIndex":0,"text":""}
+{"kind":"slide","id":"sl/16mukd","slideIndex":1,"layout":{"id":"ly/21onmpc3","name":"Blank"},"title":"Slide 2","textShapes":0,"backgroundColor":"rgba(0,0,0,1)"}
+{"kind":"image","id":"im/psrmto3u","slideIndex":1,"position":{"left":0,"top":0,"width":1208,"height":637},"fit":"contain","name":"","alt":"image (2).png"}
+{"kind":"notes","id":"nt/16mukd","slideIndex":1,"text":""}
+{"kind":"slide","id":"sl/pjhq8i","slideIndex":2,"layout":{"id":"ly/21onmpc3","name":"Blank"},"title":"Slide 3","textShapes":0,"backgroundColor":"rgba(0,0,0,1)"}
+{"kind":"image","id":"im/9ofidsb2","slideIndex":2,"position":{"left":0,"top":0,"width":1208,"height":637},"fit":"contain","name":"","alt":"image (3).png"}
+{"kind":"notes","id":"nt/pjhq8i","slideIndex":2,"text":""}
+{"kind":"slide","id":"sl/ru0pnl","slideIndex":3,"layout":{"id":"ly/21onmpc3","name":"Blank"},"title":"Slide 4","textShapes":0,"backgroundColor":"rgba(0,0,0,1)"}
+{"kind":"image","id":"im/ulwb2x8b","slideIndex":3,"position":{"left":0,"top":0,"width":1208,"height":637},"fit":"contain","name":"","alt":"image (4).png"}
+{"kind":"notes","id":"nt/ru0pnl","slideIndex":3,"text":""}
+{"kind":"slide","id":"sl/soj1in","slideIndex":4,"layout":{"id":"ly/21onmpc3","name":"Blank"},"title":"Slide 5","textShapes":0,"backgroundColor":"rgba(0,0,0,1)"}
+{"kind":"image","id":"im/ri5872l4","slideIndex":4,"position":{"left":0,"top":0,"width":1208,"height":637},"fit":"contain","name":"","alt":"Happy Bday Nanna (2026).png"}
+{"kind":"notes","id":"nt/soj1in","slideIndex":4,"text":""}
+{"kind":"slide","id":"sl/h82dof","slideIndex":5,"layout":{"id":"ly/21onmpc3","name":"Blank"},"title":"Slide 6","textShapes":0,"backgroundColor":"rgba(0,0,0,1)"}
+{"kind":"image","id":"im/ud4jutw3","slideIndex":5,"position":{"left":0,"top":0,"width":1208,"height":637},"fit":"contain","name":"","alt":"image.png"}
+{"kind":"notes","id":"nt/h82dof","slideIndex":5,"text":""}
